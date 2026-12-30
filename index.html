@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Khirod Chandra Sutar | BI and AI/ML Engineer</title>
+<meta name="description" content="BI and AI/ML engineer in Abu Dhabi, UAE. Dashboards, forecasts and AI agents, an M.Tech in Data Engineering from IIT Jodhpur, and a decision engine you can try.">
+<link rel="canonical" href="https://sutarkhirodchandra.github.io/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Khirod Chandra Sutar | BI and AI/ML Engineer">
+<meta property="og:description" content="BI and AI/ML engineer in Abu Dhabi, UAE. Dashboards, forecasts and AI agents, an M.Tech in Data Engineering from IIT Jodhpur, and a decision engine you can try.">
+<meta property="og:url" content="https://sutarkhirodchandra.github.io/">
+<meta property="og:image" content="https://sutarkhirodchandra.github.io/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800&family=Red+Hat+Text:wght@400;500;600&display=swap">
+<style>
+/* One idea: a cost landscape. Deep green ground and pale mint from the reference, gold for the decision. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#102a23);--ink:light-dark(#12302a,#f0f6f2);--soft:light-dark(#48645a,#b5cfc3);--rule:light-dark(#d3e0d9,#2c5447);--panel:light-dark(#eef4f0,#1a3d33);--old:light-dark(#b4cdc0,#4f7f6d);--deep:#12302a;--blue:#78b596;--teal:#8fcaa9;--yel:#f7cb55;--red:light-dark(#21483a,#f7cb55)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 'Red Hat Text',Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,.num{font-family:'Red Hat Display',Arial,sans-serif;font-weight:800;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4.2vw,46px);letter-spacing:-.02em;max-width:22ch}h3{font-size:22px;line-height:1.2}
+p{margin:0;max-width:66ch}
+.band{padding:clamp(48px,7vw,96px) max(5vw,16px,calc((100vw - 1240px)/2))}
+.lead{margin-top:16px;color:var(--soft)}
+.note{font-size:14px;color:var(--soft);margin-top:28px}
+button,.btn{font:600 16px/1.2 'Red Hat Text',Arial,sans-serif;min-height:46px;padding:12px 20px;border-radius:8px;border:0;cursor:pointer;display:inline-flex;align-items:center;text-decoration:none}
+:focus-visible{outline:3px solid var(--yel);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#top{position:relative;background:var(--deep);color:#fff;min-height:min(760px,100svh);display:flex;flex-direction:column;overflow:hidden;cursor:crosshair}
+#top canvas,#top>svg{position:absolute;inset:0;width:100%;height:100%}
+#top>svg{pointer-events:none}
+nav{position:relative;display:flex;flex-wrap:wrap;gap:4px 26px;align-items:center;padding:18px max(5vw,16px,calc((100vw - 1240px)/2))}
+nav b{font:800 19px 'Red Hat Display',Arial,sans-serif;margin-right:auto}
+nav a{color:#fff;text-decoration:none;font-size:16px;font-weight:500;padding:10px 0}nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.hero{position:relative;flex:1;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:24px max(5vw,16px,calc((100vw - 1240px)/2)) 90px;pointer-events:none}
+.hero>*{max-width:min(520px,46vw)}.hero a{pointer-events:auto}
+h1{font-size:clamp(38px,4.6vw,60px);letter-spacing:-.025em}
+.hero p{margin-top:18px;font-size:20px;line-height:1.5;color:#e6eee9}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.y{background:var(--yel);color:var(--deep)}.y:hover{background:#fff}
+.g{background:#12302a;color:#fff;box-shadow:inset 0 0 0 1.5px #8fcaa9}.g:hover{background:#295a49}
+#say{position:absolute;right:max(5vw,16px,calc((100vw - 1240px)/2));bottom:20px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:flex-end;background:var(--deep);border-radius:10px;padding:8px 8px 8px 16px;font-size:15px;max-width:min(620px,calc(100vw - 32px))}
+#say span{flex:1 1 200px}#say button{min-height:44px;padding:10px 16px}
+@media(max-width:760px){#top{min-height:860px}.hero{justify-content:flex-start;padding-top:20px}.hero>*{max-width:100%}nav b{flex-basis:100%}nav{gap:0 20px}nav a{padding:8px 0}}
+</style>
+<header id="top">
+<canvas id="map" aria-hidden="true"></canvas>
+<svg id="path" aria-hidden="true"></svg>
+<nav><b>Khirod Chandra Sutar</b><a href="#result">Result</a><a href="#engine">Try it</a><a href="#work">Work</a><a href="#blog">Blog</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<div class="hero">
+<h1>BI and AI/ML engineer</h1>
+<p>I build dashboards, forecasts and AI agents that tell people what to do next. 14+ years in IT and business intelligence, based in Abu Dhabi, UAE.</p>
+<div class="acts"><a class="btn y" href="#engine">Try my decision engine</a><a class="btn g" href="#contact">Hire me</a></div>
+</div>
+<div id="say"><span id="msg" role="status">This map is a cost surface. Click or tap it, and gradient descent looks for the lowest point.</span><button id="again" class="y">Random start</button></div>
+</header>
+
+<style>
+#mtech{background:#e6eee9;color:var(--deep);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px 56px;align-items:center;padding-block:clamp(36px,5vw,64px)}
+#mtech h2{max-width:none}#mtech p.i{font:700 clamp(20px,2.3vw,27px)/1.3 'Red Hat Display',Arial,sans-serif;margin-top:12px}
+#mtech svg{width:64px;height:64px;display:block;margin-bottom:14px}
+@media(max-width:760px){#mtech{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="mtech" class="band">
+<div>
+<svg aria-hidden="true" viewBox="0 0 48 48" fill="none" stroke="#12302a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M3 19 24 9l21 10-21 10Z"/><path d="M12 24v11c6 6 18 6 24 0V24M45 19v14"/></svg>
+<h2>M.Tech in Data Engineering, completed</h2>
+<p class="i">Indian Institute of Technology (IIT Jodhpur)</p>
+</div>
+<p>School of AI &amp; Data Science. My project, a Cognitive Business Intelligence System, joins machine learning forecasts, business rules and Power BI in one decision recommendation engine.</p>
+</section>
+
+<style>
+.res{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 48px;margin-top:44px}
+.res .num{font-size:clamp(44px,5.6vw,72px);letter-spacing:-.03em}
+.res>div>p{margin:6px 0 20px;min-height:3.1em}
+.b{display:grid;gap:4px;margin-top:12px;font-size:15px}.b div{display:flex;justify-content:space-between;gap:8px}.b b{font-variant-numeric:tabular-nums}
+.b i{display:block;height:22px;background:var(--old);border-radius:0 4px 4px 0}.b.on i{background:var(--red)}
+@media(max-width:860px){.res{grid-template-columns:minmax(0,1fr)}.res>div>p{min-height:0}}
+</style>
+<section id="result" class="band">
+<h2>In simulation, my engine cut inventory cost by 59%</h2>
+<p class="lead">I replayed a full year of weekly ordering decisions twice: once with a typical manual method, once with the machine learning forecast and ordering rule.</p>
+<div class="res" id="res"></div>
+<p class="note">Results come from a 51-week backtest on a synthetic retail dataset (48 region and category series), built for the M.Tech project. They show the method works in simulation and are not a client result.</p>
+</section>
+
+<style>
+#engine{background:#295a49;color:#fff}#engine .lead,#engine .note{color:#e6eee9}
+.pre{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 20px}
+.pre button,.need button{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}.pre button[aria-pressed=true],.need button[aria-pressed=true]{background:var(--yel);color:var(--deep);box-shadow:none}
+.eng{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);border-radius:14px;overflow:hidden}
+.in{background:var(--deep);padding:clamp(20px,3vw,36px);display:grid;gap:14px;align-content:start}
+.in label{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;font-size:16px}.in output{font-weight:600;font-variant-numeric:tabular-nums}
+.in input{grid-column:1/-1;width:100%;height:36px;margin:0;accent-color:var(--yel);cursor:pointer}
+.out{background:#fff;color:var(--deep);padding:clamp(20px,3vw,36px);display:flex;flex-direction:column;gap:20px}
+#do{font-size:clamp(28px,3.4vw,40px);letter-spacing:-.02em}
+.stk{position:relative;padding-top:26px;font-size:14px}.stk>div{height:34px;background:#e0eae4;display:flex;border-radius:4px;overflow:hidden}.stk i{height:100%}
+.stk u{position:absolute;top:0;height:64px;border-left:3px solid #d9920f;text-decoration:none;padding-left:6px;line-height:18px;white-space:nowrap}.stk u.r{border-left:0;border-right:3px solid #d9920f;padding:0 6px 0 0}
+.stk p{margin-top:8px;color:#48645a}.stk p b{display:inline-block;width:12px;height:12px;border-radius:2px;margin:0 5px 0 0}.stk p b+b,.stk p span{margin-right:14px}
+#why{list-style:none;margin:0;padding:0}#why li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;padding:13px 0;border-top:1px solid #d3e0d9;font-size:16px}#why li span{grid-column:1;color:#48645a}#why em{font-style:normal;font-size:14px;font-weight:600;padding:3px 10px;border-radius:99px;background:#e0eae4;align-self:start}#why em.High{background:#b23a26;color:#fff}#why em.Medium{background:var(--yel)}
+@media(max-width:860px){.eng{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="engine" class="band">
+<h2>Try it: what should this store do today?</h2>
+<p class="lead">Move the sliders. The rules turn stock, forecast and risk into one action, with the reason beside it.</p>
+<div class="pre" id="pre"></div>
+<div class="eng"><div class="in" id="in"></div>
+<div class="out"><div class="num" id="do" aria-live="polite"></div><div class="stk" id="stk"></div><ul id="why"></ul></div></div>
+<p class="note">A simplified browser version with sample numbers. It uses my project's ordering formula and alert threshold. You set the risk score here; in the project, a trained classifier predicts it.</p>
+</section>
+
+<style>
+.les{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px 72px;margin-top:40px;align-items:start}
+.les article{padding:20px 0;border-top:1px solid var(--rule)}.les article:first-child{padding-top:0;border:0}.les article p{margin-top:6px;color:var(--soft)}
+.fig{background:var(--panel);border-radius:14px;padding:clamp(20px,3vw,32px)}
+@media(max-width:860px){.les{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" style="padding-bottom:clamp(24px,3vw,40px)">
+<h2>What building it taught me</h2>
+<div class="les">
+<div>
+<article><h3>Automating more did not help</h3><p>Automatic stock transfers and urgent orders added no value once I tuned them for cost. So the engine alerts a planner and lets a person decide.</p></article>
+<article><h3>Better inputs beat a cleverer model</h3><p>Three quite different models finished within 0.3 points of each other once they could see planned promotions.</p></article>
+<article><h3>Start with the decision</h3><p>Naming the action, its cost and its timing first showed me which predictions were worth building, and which charts were not.</p></article>
+</div>
+<div class="fig"><h3>Forecast error by method</h3><p style="font-size:15px;color:var(--soft);margin-top:4px">Lower is better, 2025 test year</p><div id="mod"></div></div>
+</div>
+</section>
+
+<style>
+.pro{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:40px}
+.pro article{padding:clamp(22px,2.4vw,32px);border-radius:14px;color:var(--deep);display:flex;flex-direction:column;gap:14px}
+.pro h3{font-size:26px}.pro p{font-size:16px}.pro p:last-child{margin-top:auto;padding-top:14px;border-top:1.5px solid #12302a55;font-weight:600}
+.jobs{margin-top:32px}.job{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:6px 32px;align-items:center;padding:16px 0;border-top:1px solid var(--rule)}
+.job p{color:var(--soft);font-size:16px}.job div:last-child{position:relative;height:36px;background:var(--panel);border-radius:4px}
+.job i{position:absolute;top:0;bottom:0;border-radius:4px;background:var(--blue)}.job.now i{background:var(--red)}
+.job span{position:absolute;top:0;line-height:36px;font-size:15px;font-weight:600;white-space:nowrap}
+@media(max-width:860px){.pro{grid-template-columns:minmax(0,1fr)}}@media(max-width:640px){.job{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="work" class="band">
+<h2>Work built around a question</h2>
+<div class="pro">
+<article style="background:#8fcaa9"><h3>Digital adoption dashboard</h3><p>Power BI report on cloud adoption, AI maturity and AI adoption, with drill-through from each headline figure to its detail.</p><p>Where should we push adoption next?</p></article>
+<article style="background:#d3e8dc"><h3>Copilot adoption dashboard</h3><p>Licence use, engagement and value of Microsoft Copilot brought together in one management view.</p><p>Are our AI licences paying off?</p></article>
+<article style="background:#f7cb55"><h3>AI agents for BI teams</h3><p>Microsoft Copilot proofs of concept for knowledge search, report quality checks and KPI definitions.</p><p>Which routine checks can an agent do first?</p></article>
+</div>
+<h2 style="margin-top:clamp(48px,6vw,80px)">Five roles across government, real estate, banking and education</h2>
+<div class="jobs" id="jobs"></div>
+</section>
+
+<style>
+#blog{background:var(--panel)}
+.post{border-top:1px solid var(--rule)}.post:last-child{border-bottom:1px solid var(--rule)}
+.post summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:150px minmax(0,1fr) 44px;gap:4px 24px;align-items:center;padding:24px 0}.post summary::-webkit-details-marker{display:none}
+.post summary span{color:var(--soft);font-size:15px}.post summary p{color:var(--soft);margin-top:4px}.post h3{font-size:clamp(21px,2.4vw,27px)}
+.post summary i{width:44px;height:44px;border-radius:50%;background:var(--yel);color:var(--navy);display:grid;place-items:center;font:700 24px/1 'Red Hat Display',Arial,sans-serif}.post[open] summary i{transform:rotate(45deg)}
+.txt{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 48px;padding:4px 68px 36px 174px}.txt h4{margin:0 0 4px;font:700 18px/1.3 'Red Hat Display',Arial,sans-serif}.txt div p{font-size:16px}
+@media(max-width:860px){.post summary{grid-template-columns:minmax(0,1fr) 44px}.post summary span{grid-column:1/-1}.txt{grid-template-columns:minmax(0,1fr);padding:0 0 30px}}
+</style>
+<section id="blog" class="band">
+<h2 style="margin-bottom:36px">From my blog</h2>
+<details class="post" open><summary><span>AI and ML</span><div><h3>How my M.Tech engine turns a forecast into an action</h3><p>A forecast only helps when someone knows what to do with it.</p></div><i aria-hidden="true">+</i></summary><div class="txt"><div><h4>Predict</h4><p>One model forecasts weekly demand. A second one scores the risk of running out of stock.</p></div><div><h4>Apply the rules</h4><p>Seven business rules turn those predictions into actions, such as placing an order, warning a planner or pausing stock that is moving slowly.</p></div><div><h4>Explain</h4><p>Each recommendation arrives in Power BI with a quantity, a priority and a plain reason, so a planner can agree or push back.</p></div><div><h4>Keep a person in charge</h4><p>In my tests, automatic urgent orders added no value once costs were counted. The engine raises the alert and a person decides.</p></div></div></details>
+<details class="post"><summary><span>Migration</span><div><h3>Moving Qlik and Cognos reports to Power BI</h3><p>A migration is a chance to rebuild, so I avoid copying reports one for one.</p></div><i aria-hidden="true">+</i></summary><div class="txt"><div><h4>List what you have</h4><p>Record every report, its owner and how often people open it. Retire the unused ones before you spend time moving them.</p></div><div><h4>Rebuild the model</h4><p>Qlik load scripts and Cognos packages hold years of business logic. Move that logic into a star schema and DAX measures, not into a line-by-line copy of the old script.</p></div><div><h4>Compare the numbers together</h4><p>Ask business users to check old and new figures side by side before the old report is switched off. People adopt a report once they trust its totals.</p></div><div><h4>Tune before go-live</h4><p>Remove unused columns, prefer measures to calculated columns, and check slow visuals with Performance Analyzer.</p></div></div></details>
+<details class="post"><summary><span>Administration</span><div><h3>Keeping an on-premises Power BI Report Server healthy</h3><p>Fresh, fast dashboards depend on a few simple routines.</p></div><i aria-hidden="true">+</i></summary><div class="txt"><div><h4>Spread the refreshes</h4><p>Large datasets that refresh at the same time compete for memory. Stagger the schedules, with the heaviest models furthest apart.</p></div><div><h4>Watch memory first</h4><p>High memory use during a refresh is often the first sign that a model needs trimming.</p></div><div><h4>Read the logs early</h4><p>Check failed refreshes before the working day starts, so users never find stale numbers first.</p></div><div><h4>Test upgrades on real reports</h4><p>Run a copy of your most important reports on the new version before you upgrade the live server.</p></div></div></details>
+</section>
+
+<style>
+#skills{background:var(--deep);color:#fff}#skills .lead{color:#c3dacf}
+.pipe{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:40px;border-radius:14px;overflow:hidden}
+.pipe div{padding:24px 20px 28px;color:var(--deep)}.pipe ul{list-style:none;margin:14px 0 0;padding:0;font-size:16px;line-height:1.35}.pipe li{padding:5px 0}.pipe li b{display:block;font-size:14px;font-weight:500}
+.cert{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:24px 32px;margin-top:44px}.cert p{color:#c3dacf;font-size:16px;margin-top:4px}.cert h3{font-size:19px}
+@media(max-width:980px){.pipe{grid-template-columns:minmax(0,1fr)}.pipe div{padding:18px 20px}.pipe ul{display:flex;flex-wrap:wrap;gap:2px 18px;margin-top:6px}.pipe li b{display:inline;margin-left:5px}}
+</style>
+<section id="skills" class="band">
+<h2>I cover the whole route from source to action</h2>
+<p class="lead">Most BI work stops at the report. My stack carries on to the prediction and the follow-up.</p>
+<div class="pipe" id="pipe"></div>
+<div class="cert">
+<div><h3>M.Tech, Data Engineering</h3><p>Indian Institute of Technology (IIT Jodhpur)</p></div>
+<div><h3>MCA</h3><p>Punjab Technical University</p></div>
+<div><h3>Power BI Data Analyst Associate</h3><p>Microsoft certified, DA-100</p></div>
+<div><h3>Solutions Architect, Associate</h3><p>AWS certified</p></div>
+</div>
+</section>
+
+<style>
+#contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:32px 64px;align-items:start}
+.need{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.card{background:var(--panel);border-radius:14px;padding:clamp(22px,3vw,36px);display:grid;gap:18px}
+.card ul{margin:0;padding-left:20px}.card li{padding:4px 0}
+#note{background:var(--bg);border-radius:8px;padding:16px;font-size:16px}
+.p{background:light-dark(#12302a,#f7cb55);color:light-dark(#fff,#12302a)}.o{color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+footer{background:var(--deep);color:#c3dacf;display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between;font-size:15px;padding-block:28px!important}footer a{color:#fff}
+@media(max-width:860px){#contact{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="contact" class="band">
+<div><h2>What do you need built?</h2><p class="lead">Pick the closest match. You get the relevant experience and a message ready to send me.</p><div class="need" id="need"></div></div>
+<div class="card"><h3 id="nt"></h3><ul id="nl"></ul><p id="note"></p><div class="acts" style="margin:0"><button class="p" id="copy">Copy message</button><a class="btn y" id="mail" href="mailto:sutar.khirodchandra@gmail.com">Email me</a><a class="btn o" id="li" href="https://www.linkedin.com/in/khirod-chandra-sutar-a74b9295" target="_blank" rel="noopener">LinkedIn</a></div><p style="overflow-wrap:anywhere">sutar.khirodchandra@gmail.com</p></div>
+</section>
+<footer class="band"><span>Khirod Chandra Sutar. Abu Dhabi, UAE</span><a href="#top">Back to top</a></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i),n=x=>Math.round(x).toLocaleString('en-IN'),calm=matchMedia('(prefers-reduced-motion: reduce)');
+
+/* ---------- fixed content ---------- */
+const bar=(l,v,p,on)=>`<div class="b ${on?'on':''}"><div><span>${l}</span><b>${v}</b></div><i style="width:${p}%"></i></div>`;
+$('res').innerHTML=[
+ ['−59%','total inventory cost over the test year',['Manual method','₹153.4M',100],['My engine','₹63.2M',63.2/153.4*100]],
+ ['5.0%','forecast error, close to half the manual 9.4%',['Manual method','9.4%',100],['My engine','5.0%',5/9.4*100]],
+ ['−93%','lost sales, as shelves ran empty far less often',['Manual method','100%',100],['My engine','7%',7.2]]
+].map(([a,t,o,m])=>`<div><div class="num">${a}</div><p>${t}</p>${bar(...o)}${bar(...m,1)}</div>`).join('');
+$('mod').innerHTML=[['Same weeks last year',13],['4-week average (manual)',9.4],['Ridge regression',5.2],['Gradient boosting (used)',5,1],['Random forest',4.9]].map(([l,v,on])=>bar(l,v.toFixed(1)+'%',v/13*100,on)).join('');
+const Y=y=>(y-2013)/14*100;
+$('jobs').innerHTML=[
+ ['Power BI Developer','Netaq for E-Solutions, Abu Dhabi',2021.25,2027,'2021 to now',1],
+ ['BI Developer','DAMAC Properties, Dubai (via DiceTek)',2020.67,2021.25,'2020–2021'],
+ ['BI Engineer','Management of H.H. Sheikh Sultan Bin Zayed Al Nahyan, Abu Dhabi',2018.33,2020.55,'2018–2020'],
+ ['BI Developer','KPIT Technologies, Bangalore',2016.6,2018.33,'2016–2018'],
+ ['Technical Support Engineer','Manipal Global Education, Bangalore',2013.67,2016.55,'2013–2016']
+].map(([r,c,a,b,t,now])=>`<div class="job ${now?'now':''}"><div><h3>${r}</h3><p>${c}</p></div><div><i style="left:${Y(a)}%;width:${Y(b)-Y(a)}%"></i><span style="${now?`right:${100-Y(a)}%;padding-right:10px`:`left:${Y(b)}%;padding-left:10px`}">${t}</span></div></div>`).join('');
+$('pipe').innerHTML=[
+ ['Connect','#e6eee9',['SQL','Power Query','SSIS','Azure Data Factory','Data Lake']],
+ ['Model','#8fcaa9',[['Microsoft Fabric','2 years'],'Databricks','Snowflake','Azure Synapse','SSAS','SAP HANA']],
+ ['Predict','#a9d6ae',['Python','scikit-learn','Azure ML','R','Generative AI']],
+ ['Report','#f7cb55',[['Power BI and DAX','7 years'],'Paginated reports','Tableau','Qlik Sense, QlikView','IBM Cognos','SAP BO']],
+ ['Act','#fbe6ab',['Copilot agents','Power Automate','Power Apps','Rule engines']]
+].map(([h,c,l])=>`<div style="background:${c}"><h3>${h}</h3><ul>${l.map(s=>Array.isArray(s)?`<li>${s[0]}<b>${s[1]}</b></li>`:`<li>${s}</li>`).join('')}</ul></div>`).join('');
+
+/* ---------- decision engine ---------- */
+const F=[['stock','Stock on hand',0,3500,20,'units'],['order','Already on order',0,1500,20,'units'],['fc','Forecast per week',100,900,10,'units'],['avg','Recent weekly average',100,900,10,'units'],['risk','Risk of running out',0,100,1,'%']];
+const P=[['Normal week',[620,300,400,390,8]],['Promotion ahead',[700,400,560,400,22]],['Late supplier',[240,860,400,400,64]],['Overstocked',[2800,0,400,430,2]]];
+$('in').innerHTML=F.map(([k,l,a,b,s])=>`<label for="${k}"><span>${l}</span><output id="${k}-v"></output><input type="range" id="${k}" min="${a}" max="${b}" step="${s}"></label>`).join('');
+$('pre').innerHTML=P.map(([l],i)=>`<button data-i="${i}">${l}</button>`).join('');
+const setV=v=>{F.forEach(([k],i)=>$(k).value=v[i]);run()};
+function run(){
+ const v=F.map(([k])=>+$(k).value),[st,or,fc,av,rk]=v;
+ F.forEach(([k,,,,,u],i)=>$(k+'-v').textContent=u=='%'?v[i]+'%':n(v[i])+' '+u);
+ document.querySelectorAll('#pre button').forEach((b,i)=>b.setAttribute('aria-pressed',P[i][1].join()==v.join()));
+ const S=3*fc+2*.044*Math.sqrt(3)*fc,pos=st+or,q=Math.max(0,Math.round(S-pos)),cov=st/fc,up=fc/av-1,R=[];
+ if(rk>=26)R.push([rk>=60?'High':'Medium','Alert the planner',`Risk is ${rk}%, above the 26% alert line. Confirm the next delivery date.`]);
+ if(cov>6)R.push(['Medium','Pause orders or promote',`Stock covers ${cov.toFixed(1)} weeks of demand. The limit is 6 weeks.`]);
+ if(up>.15)R.push(['Medium','Raise allocation before the peak',`Forecast is ${Math.round(up*100)}% above the recent average. The trigger is 15%.`]);
+ if(q)R.push(['Low',`Order ${n(q)} units`,`Target is ${n(S)} units: three weeks of forecast plus safety stock.`]);
+ if(!R.length)R.push(['Low','No action needed','Stock and orders already reach the target.']);
+ const act=rk>=26?(q?`Check the delivery, then order ${n(q)}`:'Call the supplier today'):cov>6?'Pause new orders':q?`Order ${n(q)} units`:'Hold, no action needed';
+ if($('do').textContent!=act)$('do').textContent=act;
+ $('why').innerHTML=R.map(([p,a,w])=>`<li><b>${a}</b><em class="${p}">${p}</em><span>${w}</span></li>`).join('');
+ const mx=Math.max(S,pos)*1.12,x=S/mx*100;
+ $('stk').innerHTML=`<u class="${x>55?'r':''}" style="${x>55?`right:${100-x}%`:`left:${x}%`}">Target ${n(S)}</u><div><i style="width:${st/mx*100}%;background:#295a49"></i><i style="width:${or/mx*100}%;background:#8fcaa9"></i></div><p><b style="background:#295a49"></b><span>On hand</span><b style="background:#8fcaa9"></b><span>On order</span></p>`;
+}
+$('in').addEventListener('input',run);
+$('pre').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setV(P[b.dataset.i][1])});
+
+/* ---------- contact ---------- */
+const N=[
+ ['Power BI or Fabric','Power BI and Fabric delivery',['7 years of Power BI, including DAX, Power Query and data modelling','2 years of Microsoft Fabric','Experience publishing to on-premises Power BI Report Server'],'a Power BI / Fabric role'],
+ ['Forecasting and ML','Forecasting and machine learning',['Demand forecast with 5.0% error against 9.4% for the manual method, in backtest','Stockout classifier with an AUC of 0.79','Python, scikit-learn, Azure ML and Databricks'],'a forecasting / machine learning project'],
+ ['AI agents','AI agents for data teams',['Copilot proofs of concept for search, report checks and KPI definitions','Power Automate and Power Apps for the follow-up steps','A tested view on when a person should stay in charge'],'an AI agents project'],
+ ['BI migration','Moving to a modern BI platform',['Hands-on with Cognos, Qlik, Tableau, SAP BO and Power BI','SSAS, SSIS and SSRS on the Microsoft side','AWS Solutions Architect Associate, with Azure data services experience'],'a BI migration']
+];
+let cur=0;
+$('need').innerHTML=N.map(([l],i)=>`<button data-i="${i}">${l}</button>`).join('');
+function pick(i){cur=i;const[,t,l,m]=N[i];document.querySelectorAll('#need button').forEach((b,j)=>b.setAttribute('aria-pressed',i==j));$('nt').textContent=t;$('nl').innerHTML=l.map(s=>`<li>${s}</li>`).join('');$('note').textContent=`Hi Khirod, I saw your portfolio and we have ${m} that looks like a good fit. Are you free for a 20-minute call this week?`;$('copy').textContent='Copy message';$('mail').href='mailto:sutar.khirodchandra@gmail.com?subject='+encodeURIComponent('Your portfolio: '+t)+'&body='+encodeURIComponent($('note').textContent)}
+$('need').addEventListener('click',e=>{const b=e.target.closest('button');if(b)pick(+b.dataset.i)});
+$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('note').textContent);$('copy').textContent='Copied'}catch{getSelection().selectAllChildren($('note'));$('copy').textContent='Selected, press copy'}});
+
+/* ---------- landscape and gradient descent ---------- */
+const M=[3.4,.5],g=(u,v,a,b,s,t,r)=>{const c=Math.cos(r),d=Math.sin(r),x=u-a,y=v-b,p=(x*c+y*d)/s,q=(y*c-x*d)/t;return Math.exp(-(p*p+q*q))};
+const cost=(u,v)=>1-.5*g(u,v,3.4,.5,1.15,.62,-.3)-.46*g(u,v,3.4,.5,.4,.25,-.45)-.26*g(u,v,1.75,.95,.5,.3,.35)+.15*g(u,v,2.75,.02,.42,.3,.5)+.1*g(u,v,2.55,1,.5,.28,-.2)+.02*Math.sin(3.1*u+2*v);
+const ST=[[0,244,185,58],[.09,247,213,107],[.2,223,227,154],[.33,159,208,164],[.46,95,166,132],[.6,58,122,98],[.73,41,90,73],[.86,33,72,58],[1.05,20,51,42]];
+const ramp=t=>{let i=1;while(i<ST.length-1&&t>ST[i][0])i++;const a=ST[i-1],b=ST[i],k=Math.min(1,Math.max(0,(t-a[0])/(b[0]-a[0])));return[1,2,3].map(j=>a[j]+(b[j]-a[j])*k)};
+const B=21,LO=cost(...M),pal=Array.from({length:B+4},(_,k)=>ramp(k/B));
+let W=0,H=0,V={},pts=[],raf=0;
+const top_=$('top'),cv=$('map'),toU=(x,y)=>[(x-V.cx)/V.s+M[0],(y-V.cy)/V.s+M[1]],toX=(u,v)=>[(u-M[0])*V.s+V.cx,(v-M[1])*V.s+V.cy];
+function paint(){
+ W=top_.clientWidth;H=top_.clientHeight;
+ V=W>760?{cx:W*.755,cy:H*.47,s:Math.max(H*.86,W*.42)}:{cx:W*.56,cy:H*.71,s:W*.98};
+ const q=Math.min(devicePixelRatio||1,1.5),w=cv.width=Math.round(W*q),h=cv.height=Math.round(H*q),t=new Float32Array(w*h);
+ for(let j=0,k=0;j<h;j++)for(let i=0;i<w;i++,k++){const[u,v]=toU(i/q,j/q);t[k]=Math.max(0,(cost(u,v)-LO)/(1.06-LO)*B)}
+ const c=cv.getContext('2d'),im=c.createImageData(w,h),d=im.data;
+ for(let j=0,k=0;j<h;j++)for(let i=0;i<w;i++,k++){
+  const z=t[k],gx=(i<w-1?t[k+1]:t[k-1])-z,gy=(j<h-1?t[k+w]:t[k-w])-z,e=Math.hypot(gx,gy)+1e-5,f=Math.floor(z),r=z-f,m=Math.max(0,Math.min(1,(r-1)/e+1)),l=Math.max(0,Math.min(1,1.2-Math.min(r,1-r)/e))*.13,a=pal[Math.min(f,B+2)],b=pal[Math.min(f+1,B+3)];
+  for(let s=0;s<3;s++){const x=a[s]*(1-m)+b[s]*m;d[k*4+s]=x+(255-x)*l}d[k*4+3]=255}
+ c.putImageData(im,0,0)}
+function descend(u,v){
+ let p=[u,v],w=[0,0],P=[p],e=1e-3,i=0;
+ for(;i<500;i++){const gx=(cost(p[0]+e,p[1])-cost(p[0]-e,p[1]))/2/e,gy=(cost(p[0],p[1]+e)-cost(p[0],p[1]-e))/2/e;w=[.86*w[0]-.0042*gx,.86*w[1]-.0042*gy];p=[p[0]+w[0],p[1]+w[1]];P.push(p);if(i>8&&Math.hypot(...w)<4e-4&&Math.hypot(gx,gy)<.03)break}
+ return P}
+function draw(k){
+ const X=pts.slice(0,k+1).map(p=>toX(...p)),a=X[0],z=X[X.length-1];
+ $('path').innerHTML=`<path d="M${X.map(p=>p.map(c=>c.toFixed(1)).join(' ')).join('L')}" fill="none" stroke="#12302a" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/><path d="M${X.map(p=>p.map(c=>c.toFixed(1)).join(' ')).join('L')}" fill="none" stroke="#fff" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="${a[0]}" cy="${a[1]}" r="7" fill="#fff" stroke="#12302a" stroke-width="3"/><circle cx="${z[0]}" cy="${z[1]}" r="13" fill="#fff" stroke="#12302a" stroke-width="4"/><circle cx="${z[0]}" cy="${z[1]}" r="4" fill="#12302a"/>`}
+function go(u,v,quiet){
+ pts=descend(u,v);cancelAnimationFrame(raf);
+ const l=pts[pts.length-1],ok=Math.hypot(l[0]-M[0],l[1]-M[1])<.08,end=()=>{if(!quiet)$('msg').textContent=ok?`Found the lowest cost in ${pts.length-1} steps. Try starting further away.`:`Stuck after ${pts.length-1} steps, away from the best answer. A poor start can trap a model, so it pays to test several.`};
+ if(calm.matches||quiet){draw(pts.length-1);return end()}
+ $('msg').textContent='Searching for the lowest cost…';let k=0;
+ const f=()=>{k=Math.min(pts.length-1,k+Math.max(1,Math.floor(pts.length/110)));draw(k);k<pts.length-1?raf=requestAnimationFrame(f):end()};f()}
+top_.addEventListener('click',e=>{if(e.target.closest('a,button,#say'))return;const r=top_.getBoundingClientRect();go(...toU(e.clientX-r.left,e.clientY-r.top))});
+$('again').addEventListener('click',()=>{const m=W>760;go(...toU(W*(m?.5+Math.random()*.47:.05+Math.random()*.9),H*(m?.12+Math.random()*.7:.5+Math.random()*.38)))});
+const first=()=>go(...toU(W>760?W*.6:W*.14,W>760?H*.17:H*.55),true);
+paint();first();
+let tm;const ro=new ResizeObserver(()=>{if(top_.clientWidth==W&&top_.clientHeight==H)return;clearTimeout(tm);tm=setTimeout(()=>{paint();pts.length?draw(pts.length-1):first()},120)});ro.observe(top_);
+
+/* ---------- start ---------- */
+const start=s=>{setV(s?.v||P[2][1]);pick(s?.c||0)};
+start();
+}
+</script>
+</body>
+</html>
